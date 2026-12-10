@@ -1,0 +1,16 @@
+{
+  "transport": "gmail",
+  "draft_id": "r1843553531897489338",
+  "gmail_response": "Draft sent. Message ID: 1a236081e7023d45",
+  "to": [
+    "pravin@waffor.com"
+  ],
+  "cc": [],
+  "subject": "MioSalon Release Update - Staff Online Booking Visibility Permission for Staff Profile Settings",
+  "inline_images_count": 2,
+  "published_at": "2026-12-02T14:43:46.323994+05:30",
+  "verified_by": "Vinoth Pandian S",
+  "verified_at": "2026-12-02T14:43:33.186587+05:30",
+  "input_hash": "da62199f436fa723bfb753731a0e1f9a1b715ddd32cab9999879175b0a1ba39f",
+  "draft_hash": "0ab85d3606e822ec5a04f20f89626bdbe94727db382e65cc4818530cf5cfe846"
+}

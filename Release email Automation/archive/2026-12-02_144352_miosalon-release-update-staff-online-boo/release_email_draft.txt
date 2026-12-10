@@ -1,0 +1,47 @@
+Subject: MioSalon Release Update - Staff Online Booking Visibility Permission for Staff Profile Settings
+Release Date: 02/12/2026
+
+Hi Team,
+
+A new staff permission, Option to Show Staff for Online Booking, has been introduced in MioSalon under Settings → Staff → Permissions and Roles & Permissions. This enhancement restricts who can access and modify a staff member's online booking visibility when adding or editing staff details.
+
+PREVIOUS FUNCTIONALITY
+----------------------
+Previously, there was no dedicated permission control under Settings → Staff → Permissions and Roles & Permissions to restrict access to the "Show this staff for online booking" option while adding or editing staff details.
+
+ENHANCED FUNCTIONALITY
+----------------------
+- Added the "Option to Show Staff for Online Booking" permission under Settings → Staff → Permissions and Roles & Permissions.
+- This permission is disabled by default for staff members.
+- When enabled for a staff member, users can access and manage the "Show this staff for online booking" option while adding or editing staff details.
+- When the permission is not granted, the option remains inaccessible and displays a "Permission Required" message.
+- Users without the required permission cannot enable or modify the staff visibility setting for online booking.
+
+[Screenshot: Add Staff screen showing the "Permission Required" notice and disabled "Show this staff for online booking" option when permission is not granted (image.png)]
+
+STAFF PERMISSION
+----------------
+- Permission Name: Option to Show Staff for Online Booking
+- Location: Settings → Staff → Permissions and Roles & Permissions
+- Default State: Disabled by default for staff members
+
+[Screenshot: Assign Roles & Permissions under Settings → Staff showing "Option to Show Staff for Online Booking" unchecked by default (image copy.png)]
+
+MIOSALON PACKAGE (PLANS)
+------------------------
+Premium
+
+IMPORTANT NOTE
+--------------
+Because "Option to Show Staff for Online Booking" is disabled by default for staff members, users without this permission will see a "Permission Required" message and will not be able to enable or modify the "Show this staff for online booking" setting.
+
+ACTION REQUIRED
+---------------
+Please enable the "Option to Show Staff for Online Booking" permission for authorized staff roles under Settings → Staff → Permissions and Roles & Permissions as required.
+
+Thank you for your continued support and collaboration. Please feel free to reach out if you have any questions or feedback.
+
+---------------------------
+Thanks & Regards,
+Vinoth Pandian S
+Quality Assurance Executive

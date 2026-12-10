@@ -1,0 +1,13 @@
+{
+  "transport": "external_verified",
+  "to": [
+    "pravin@waffor.com"
+  ],
+  "cc": [],
+  "subject": "[MioSalon Release Update] Staff Online Booking Visibility Permission for Staff Profile Settings",
+  "published_at": "2026-12-02T00:23:44.646724+05:30",
+  "verified_by": "Vinoth Pandian S",
+  "verified_at": "2026-12-02T00:20:59.758365+05:30",
+  "input_hash": "da62199f436fa723bfb753731a0e1f9a1b715ddd32cab9999879175b0a1ba39f",
+  "draft_hash": "34132c114c6507954f12998459972e7b6b519e6461cafb7b8fef7b4deba79fdb"
+}

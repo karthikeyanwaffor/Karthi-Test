@@ -1,0 +1,15 @@
+{
+  "verified": true,
+  "verified_by": "Vinoth Pandian S",
+  "verified_at": "2026-12-02T14:43:33.186587+05:30",
+  "published": true,
+  "published_at": "2026-12-02T14:43:46.323994+05:30",
+  "input_hash": "da62199f436fa723bfb753731a0e1f9a1b715ddd32cab9999879175b0a1ba39f",
+  "draft_hash": "0ab85d3606e822ec5a04f20f89626bdbe94727db382e65cc4818530cf5cfe846",
+  "html_hash": "ff26920d5103391597d09a70b01ce62523cae9901fbaf65dc3fcec900d3ff549",
+  "screenshot_hashes": {
+    "image.png": "faada807a1d8abcf6518cfd6034f0de2882f27b703c5a1b86d3efd88e4aaf631",
+    "image copy.png": "9be90bc84e1c95a1b55950cd83bcdba62ad15b1fbf0031f12e742acd203278ba"
+  },
+  "transport": "gmail"
+}

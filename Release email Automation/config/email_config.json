@@ -1,0 +1,40 @@
+{
+  "software_name": "MioSalon",
+  "email_defaults": {
+    "to": [
+      "pravin@waffor.com"
+    ],
+    "cc": [],
+    "default_release_type": "Enhancement",
+    "subject_prefix": "MioSalon Release Update -",
+    "default_greeting": "Hi Team,",
+    "default_closing": "Thank you for your continued support and collaboration. Please feel free to reach out if you have any questions or feedback.",
+    "default_footer_signoff": "Thanks & Regards,",
+    "default_footer_name": "<YOUR_NAME>",
+    "default_footer_role": "<YOUR_ROLE>",
+    "default_footer_org": ""
+  },
+  "publishing": {
+    "transport": "smtp",
+    "gmail_account": "vinothpandian@waffor.com",
+    "gmail_from": "",
+    "require_verification": true,
+    "archive_after_publish": true,
+    "prevent_duplicate_publish": true
+  },
+  "paths": {
+    "prompt_file": "01_prompt/PROMPT_DO_NOT_TOUCH.md",
+    "input_file": "02_input/release_input form.md",
+    "input_template_file": "config/release_input.template.md",
+    "screenshots_dir": "ui_screenshots",
+    "validation_script": "03_validation/validate_DO_NOT_TOUCH.py",
+    "draft_markdown": "04_output/release_email_draft.md",
+    "draft_html": "04_output/release_email_draft.html",
+    "draft_cid_html": "04_output/release_email_cid.html",
+    "inline_assets_dir": "04_output/inline_assets",
+    "draft_text": "04_output/release_email_draft.txt",
+    "publish_payload": "04_output/publish_payload.json",
+    "verification_status": "04_output/verification_status.json",
+    "archive_dir": "archive"
+  }
+}

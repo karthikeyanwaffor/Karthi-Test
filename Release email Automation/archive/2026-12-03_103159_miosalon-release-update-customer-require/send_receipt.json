@@ -1,0 +1,16 @@
+{
+  "transport": "gmail",
+  "draft_id": "r7654575134331711018",
+  "gmail_response": "Draft sent. Message ID: 1a23a47e078483e3",
+  "to": [
+    "updates@miosalon.com"
+  ],
+  "cc": [],
+  "subject": "MioSalon Release Update - Customer Requirement: Invoice Date Column in Payment Mode Report (UI, Excel & PDF)",
+  "inline_images_count": 1,
+  "published_at": "2026-12-03T10:31:51.438426+05:30",
+  "verified_by": "Vinoth Pandian S",
+  "verified_at": "2026-12-03T10:31:37.295229+05:30",
+  "input_hash": "b977866ed8325a5bcf220e89f506f149b7d930de305870b1cc7a8a5f4f04a37e",
+  "draft_hash": "d84ab2a72eae68e3801981c2902d3addba3104046c22e9ce196f2b95e58bf0c9"
+}

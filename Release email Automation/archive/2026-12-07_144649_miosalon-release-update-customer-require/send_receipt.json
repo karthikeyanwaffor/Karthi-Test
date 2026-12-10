@@ -1,0 +1,18 @@
+{
+  "transport": "gmail",
+  "draft_id": "r-2328756672685847840",
+  "gmail_response": "Draft sent. Message ID: 1a24fcaa053c1392",
+  "to": [
+    "updates@miosalon.com"
+  ],
+  "cc": [],
+  "subject": "MioSalon Release Update - Customer Requirement: Settings Navigation Widgets for Relocated SMS Recharge & Miscellaneous Charges",
+  "inline_images_count": 2,
+  "gmail_account": "vinothpandian@waffor.com",
+  "from": "vinothpandian@waffor.com",
+  "published_at": "2026-12-07T14:46:41.228657+05:30",
+  "verified_by": "Vinoth Pandian S",
+  "verified_at": "2026-12-07T14:46:32.878486+05:30",
+  "input_hash": "4476641b0a5f2f1743df5e785957ee8830ef0b0529180ac499b7cd838a06c260",
+  "draft_hash": "5bb27eeddaec3fbd46231a830b54989477dfc07ae37c10e9dff0c546be3dbb90"
+}
