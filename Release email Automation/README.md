@@ -45,6 +45,7 @@ Release email Automation/
 ## 11 Mandatory Email Sections Enforced by Validation
 
 Every generated release email must contain all 11 sections in strict order:
+
 1. **Release Subject**
 2. **Greeting**
 3. **Enhancement Overview**
@@ -71,6 +72,7 @@ Every generated release email must contain all 11 sections in strict order:
 ## Daily Usage
 
 ### Method A: Inside Antigravity Chat (Recommended)
+
 1. Fill in today's release notes in `02_input/release_input form.md` and drop any UI screenshots into `ui_screenshots/`.
 2. Ask Antigravity:
    > *"Read `01_prompt/PROMPT_DO_NOT_TOUCH.md`, `02_input/release_input form.md`, and inspect all screenshots in `ui_screenshots/`. Validate the input, generate the release email draft placing each screenshot at the end of the suitable section, validate the output, and show me the preview to verify before publishing."*
@@ -101,6 +103,7 @@ python3 scripts/release_pipeline.py publish --transport gmail   # or --transport
 ```
 
 Or run the entire interactive flow in one command:
+
 ```bash
 python3 scripts/release_pipeline.py run
 ```
